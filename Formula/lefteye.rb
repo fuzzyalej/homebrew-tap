@@ -1,8 +1,8 @@
 class Lefteye < Formula
   desc "Native macOS markdown viewer and editor"
   homepage "https://github.com/fuzzyalej/lefteye"
-  url "https://github.com/fuzzyalej/lefteye/releases/download/v0.1.0/Lefteye-0.1.0.tar.gz"
-  sha256 "327bd78e2ac05d366986bc1879298dfea7648ff020adba41c78f3cd35c52a4fe"
+  url "https://github.com/fuzzyalej/lefteye/releases/download/v0.2.0/Lefteye-0.2.0.tar.gz"
+  sha256 "a5d9f5b3ae4071e8abc4274ee7d3ec1217ddc819c5258d8f96912e4fde5288cf"
   license "MIT"
 
   depends_on macos: :sequoia
@@ -14,7 +14,7 @@ class Lefteye < Formula
 
   def caveats
     <<~EOS
-      To find Lefteye in Spotlight and the Applications folder, run:
+      To show Lefteye in Spotlight and Launchpad, run:
         ln -sfn #{opt_prefix}/Lefteye.app /Applications/Lefteye.app
 
       If /Applications/Lefteye.app already exists, remove it first.
