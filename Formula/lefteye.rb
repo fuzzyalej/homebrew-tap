@@ -1,8 +1,8 @@
 class Lefteye < Formula
   desc "Native macOS markdown viewer and editor"
   homepage "https://github.com/fuzzyalej/lefteye"
-  url "https://github.com/fuzzyalej/lefteye/releases/download/v0.2.0/Lefteye-0.2.0.tar.gz"
-  sha256 "a5d9f5b3ae4071e8abc4274ee7d3ec1217ddc819c5258d8f96912e4fde5288cf"
+  url "https://github.com/fuzzyalej/lefteye/releases/download/v0.3.0/Lefteye-0.3.0.tar.gz"
+  sha256 "1f88dcda537cd98fbb96bf7e12a77d62dc136b6c19501da623e77d9ac9fee599"
   license "MIT"
 
   depends_on macos: :sequoia
